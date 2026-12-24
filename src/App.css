@@ -4,6 +4,7 @@
   --space-6: 24px;
   --color-surface: #ffffff;
   --color-text: #1c1b19;
+  --color-text-secondary: #5f5c55;
   --color-border: #d8d5cf;
 }
 
@@ -17,9 +18,33 @@
   color: var(--color-text);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  hierarchy-level: var(--color-text);
-  spacing: var(--space-6);
-  button-hover: var(--color-border);
-  keyboard-focus: var(--color-border);
-  keyboard-pressed: var(--color-border);
+}
+
+.teacher-card__name {
+  color: var(--color-text);
+  margin: var(--space-2);
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.teacher-card__skill {
+  color: var(--color-text-secondary);
+  margin: var(--space-2);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.teacher-card__price {
+    color: var(--color-text);
+    margin: var(--space-2);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.teacher-card__action {
+    padding: var(--space-2);
+    border: 2px solid var(--color-border);
+    color: var(--color-text);
+    background: var(--color-surface);
+
 }
