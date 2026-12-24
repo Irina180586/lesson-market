@@ -37,7 +37,7 @@
 .teacher-card__price {
     color: var(--color-text);
     margin: var(--space-2);
-    font-size: 16px;
+    font-size: 24px;
     font-weight: 400;
 }
 
@@ -46,5 +46,4 @@
     border: 2px solid var(--color-border);
     color: var(--color-text);
     background: var(--color-surface);
-
 }
