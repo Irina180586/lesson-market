@@ -6,6 +6,8 @@
   --color-text: #1c1b19;
   --color-text-secondary: #5f5c55;
   --color-border: #d8d5cf;
+  --color-hover: #f1efea;
+  --color-pressed: #e4e1da;
 }
 
 .page {
@@ -46,4 +48,17 @@
     border: 2px solid var(--color-border);
     color: var(--color-text);
     background: var(--color-surface);
+}
+
+.teacher-card__action:hover {
+  background: var(--color-hover);
+}
+
+.teacher-card__action:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.teacher-card__action:active {
+  background: var(--color-pressed);
 }
