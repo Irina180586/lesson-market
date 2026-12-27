@@ -37,7 +37,7 @@ function App() {
           <div className="teacher-card__body">
             <h2 className="teacher-card__name">Tomás Reyes</h2>
             <p className="teacher-card__skill">Drums, all levels</p>
-            <p className="teacher-card__rating">0 reviews</p>
+            <p className="teacher-card__rating">new hire</p>
             <p className="teacher-card__price">$40 per lesson</p>
             <button type="button" className="teacher-card__action">
               See open times
